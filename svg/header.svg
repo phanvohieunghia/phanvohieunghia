@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Phan Võ Hiếu Nghĩa - Frontend Developer, React and TypeScript">
+  <defs>
+    <radialGradient id="a" cx="85%" cy="0%" r="70%"><stop offset="0" stop-color="#bd93f9" stop-opacity=".35"/><stop offset="1" stop-color="#bd93f9" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b" cx="5%" cy="100%" r="55%"><stop offset="0" stop-color="#61dafb" stop-opacity=".22"/><stop offset="1" stop-color="#61dafb" stop-opacity="0"/></radialGradient>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".08"/></pattern>
+  </defs>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect width="1200" height="300" rx="20" fill="#0f1117"/>
+    <rect width="1200" height="300" rx="20" fill="url(#g)"/>
+    <rect width="1200" height="300" rx="20" fill="url(#a)"/>
+    <rect width="1200" height="300" rx="20" fill="url(#b)"/>
+    <text x="80" y="102" font-size="26" fill="#8b949e">Hi there, I'm</text>
+    <text x="76" y="175" font-size="68" font-weight="800" fill="#f0f6fc">Phan Võ Hiếu Nghĩa</text>
+    <text x="80" y="228" font-size="28" font-weight="600" fill="#bd93f9">Frontend Developer · React &amp; TypeScript</text>
+  </g>
+</svg>
