@@ -17,8 +17,10 @@
 
 ### Featured projects
 
-- ⌨️ **[nKeyboard](https://github.com/phanvohieunghia/nKeyboard)**: a Vietnamese input method that switches back to English after you stop typing
-- 📈 **[Code Monitoring](https://github.com/phanvohieunghia/code-monitoring)**: a VS Code extension showing line counts and growth for every file and commit
+<p>
+  <a href="https://github.com/phanvohieunghia/nKeyboard"><img width="49%" src="svg/nkeyboard.svg" alt="nKeyboard: Vietnamese typing that switches back to English" /></a>
+  <a href="https://github.com/phanvohieunghia/code-monitoring"><img width="49%" src="svg/code-monitoring.svg" alt="Code Monitoring: VS Code extension tracking code growth" /></a>
+</p>
 
 ### GitHub stats
 
