@@ -1,13 +1,24 @@
-<img src="svg/header.svg" width="100%" alt="Phan Võ Hiếu Nghĩa, Frontend Developer">
+<img src="svg/header.svg" width="100%" alt="Phan Võ Hiếu Nghĩa, Software Engineer">
 
 ### About me
 
-- 💻 I build web apps with **TypeScript** and **React**
-- 🧰 I also make small developer tools and browser extensions
+- 🌐 Full-stack **web and mobile** apps with **TypeScript**: Next.js, NestJS, React Native (Expo)
+- 🎙️ **Speech AI** services in **Python**: speech-to-text and text-to-speech with FastAPI and PyTorch
+- 🚀 I ship with **Docker** and **GitHub Actions**
 
 ### Tech stack
 
-<img alt="HTML, CSS, JavaScript, TypeScript, React, Redux, Sass, Git" src="https://skillicons.dev/icons?i=html,css,js,ts,react,redux,sass,git" />
+| | |
+|---|---|
+| **Frontend & Mobile** | <img alt="TypeScript, React, Next.js, Tailwind CSS, Vite" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite" /> |
+| **Backend & Data** | <img alt="NestJS, Python, FastAPI, PostgreSQL, Redis, PyTorch" src="https://skillicons.dev/icons?i=nestjs,py,fastapi,postgres,redis,pytorch" /> |
+| **Native** | <img alt="Swift, Kotlin, C++" src="https://skillicons.dev/icons?i=swift,kotlin,cpp" /> |
+| **DevOps** | <img alt="Docker, Nginx, GitHub Actions, AWS S3" src="https://skillicons.dev/icons?i=docker,nginx,githubactions,aws" /> |
+
+### Featured projects
+
+- ⌨️ **[nKeyboard](https://github.com/phanvohieunghia/nKeyboard)**: a Vietnamese input method that switches back to English after you stop typing
+- 📈 **[Code Monitoring](https://github.com/phanvohieunghia/code-monitoring)**: a VS Code extension showing line counts and growth for every file and commit
 
 ### GitHub stats
 
