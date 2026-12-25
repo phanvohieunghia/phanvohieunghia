@@ -1,32 +1,28 @@
-<a href="#">
-  <img src="svg/banner.svg" width='1200' alt="Background error" width="100%">
-</a>
+<img src="svg/header.svg" width="100%" alt="Phan Võ Hiếu Nghĩa, Software Engineer">
 
-## <img src='https://media.giphy.com/media/PmdWKodlTy9dKJccrJ/giphy.gif' width='35' /> Github Profile Stats
-<div align="center">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phanvohieunghia&hide=c%23,powershell,Mathematica,Ruby,Objective-C,Objective-C%2b%2b,Cuda&title_color=bd93f9&text_color=ffffff&icon_color=61dafb&langs_count=8&hide_border=true&layout=compact&bg_color=0,000000,2D233B" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=phanvohieunghia&show_icons=true&theme=react&border_color=ff79c6&title_color=bd93f9&icon_color=bd93f9&hide_border=true&bg_color=0,000000,2D233B" />
-</div>
-<br>
+### About me
 
-## <img src='https://media.giphy.com/media/uhQuegHFqkVYuFMXMQ/giphy.gif' width='35' /> Technologies and Tools
-<div>
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Ahtml"><img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26.svg?logo=html5&logoColor=white"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Acss"><img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6.svg?logo=css3&logoColor=white"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Ajavascript"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?logo=javascript&logoColor=black"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Agit"><img alt="Git" src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3react"><img alt="React" src="https://img.shields.io/badge/React-5FD0EC.svg?logo=react&logoColor=black"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Asass"><img alt="SASS" src="https://img.shields.io/badge/Sass-hotpink.svg?logo=SASS&logoColor=white"></a>
-	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3Aredux"><img alt="Redux" src="https://img.shields.io/badge/Redux-764ABC.svg?logo=redux&logoColor=white"></a>
-  	&nbsp;
-	<a href="https://github.com/search?q=user%3ADenverCoder1+language%3AtypeScript"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC.svg?logo=typescript&logoColor=white"></a>
-</div>
-<a href="#">
-  <img src="svg/wave.svg" width='1200' alt="Background error">
-</a>
+🌐 Web & mobile with **TypeScript** &nbsp;·&nbsp; 🎙️ Speech AI with **Python** &nbsp;·&nbsp; 🚀 Shipped with **Docker**
+
+### Tech stack
+
+| | |
+|---|---|
+| **Frontend & Mobile** | <img alt="TypeScript, React, Next.js, Tailwind CSS, Vite" src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,vite" /> |
+| **Backend & Data** | <img alt="NestJS, Python, FastAPI, PostgreSQL, Redis, PyTorch" src="https://skillicons.dev/icons?i=nestjs,py,fastapi,postgres,redis,pytorch" /> |
+| **Native** | <img alt="Swift, Kotlin, C++" src="https://skillicons.dev/icons?i=swift,kotlin,cpp" /> |
+| **DevOps** | <img alt="Docker, Nginx, GitHub Actions, AWS S3" src="https://skillicons.dev/icons?i=docker,nginx,githubactions,aws" /> |
+
+### Featured projects
+
+<p>
+  <a href="https://github.com/phanvohieunghia/nKeyboard"><img width="49%" src="svg/nkeyboard.svg" alt="nKeyboard: Vietnamese typing that switches back to English" /></a>
+  <a href="https://github.com/phanvohieunghia/code-monitoring"><img width="49%" src="svg/code-monitoring.svg" alt="Code Monitoring: VS Code extension tracking code growth" /></a>
+</p>
+
+### GitHub stats
+
+<p>
+  <img height="175" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=phanvohieunghia&show_icons=true&hide_rank=true&card_width=420&hide_border=true&bg_color=161b22&title_color=bd93f9&text_color=c9d1d9&icon_color=bd93f9" />
+  <img height="175" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phanvohieunghia&layout=compact&langs_count=6&card_width=350&hide_border=true&bg_color=161b22&title_color=bd93f9&text_color=c9d1d9&icon_color=bd93f9" />
+</p>
