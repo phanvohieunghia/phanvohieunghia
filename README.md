@@ -2,9 +2,7 @@
 
 ### About me
 
-- 🌐 Full-stack **web and mobile** apps with **TypeScript**: Next.js, NestJS, React Native (Expo)
-- 🎙️ **Speech AI** services in **Python**: speech-to-text and text-to-speech with FastAPI and PyTorch
-- 🚀 I ship with **Docker** and **GitHub Actions**
+🌐 Web & mobile with **TypeScript** &nbsp;·&nbsp; 🎙️ Speech AI with **Python** &nbsp;·&nbsp; 🚀 Shipped with **Docker**
 
 ### Tech stack
 
